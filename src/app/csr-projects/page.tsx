@@ -56,14 +56,6 @@ const presentProjects = [
       "Ambuja Neotia group has supported the 'CSR Project' (purpose-modified fully equipped launch) at Sundarbans to deliver accessible and affordable primary care to the last mile population of Sundarbans.",
   },
   {
-    logo: "/csr/present/aditya_birla_jan_seva_trust.png",
-    partner:
-      "Aditya Birla Jan Seva Trust (Jayashree Textiles, Grasim Industries Ltd.)",
-    title: "TRANSFORM",
-    description:
-      "Technology innovations driven precancer and cancer Risk Assessment, Novel Screening among Females, Onset detection, earlier Remedy and Management. Consists of i) a data-driven approach, ii) innovation of frugal health-tech, iii) training local female community health workers and iv) task-shifting from doctors to health workers. Screening of Cancer: Cervix, Breast and Oral Cavity. Location: Rishra, West Bengal.",
-  },
-  {
     logo: "/csr/present/Balmer Lawrie.png",
     partner: "Balmer Lawrie & Co. Ltd.",
     title: "Uday – Healthcare at the Doorstep",
@@ -81,6 +73,14 @@ const presentProjects = [
 
 // ── Past Projects ─────────────────────────────────────────────────────────────
 const pastProjects = [
+  {
+    logo: "/csr/present/aditya_birla_jan_seva_trust.png",
+    partner:
+      "Aditya Birla Jan Seva Trust (Jayashree Textiles, Grasim Industries Ltd.)",
+    title: "TRANSFORM",
+    description:
+      "Technology innovations driven precancer and cancer Risk Assessment, Novel Screening among Females, Onset detection, earlier Remedy and Management. Consists of i) a data-driven approach, ii) innovation of frugal health-tech, iii) training local female community health workers and iv) task-shifting from doctors to health workers. Screening of Cancer: Cervix, Breast and Oral Cavity. Location: Rishra, West Bengal.",
+  },
   {
     logo: "/csr/present/mahanagar_gas.png",
     partner: "Mahanagar Gas Limited (MGL)",
