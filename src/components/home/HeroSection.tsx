@@ -51,7 +51,7 @@ export default function HeroSection({ content }: HeroSectionProps) {
           <div className="relative overflow-visible bg-surface p-0 mt-8 lg:mt-0">
             <div className="relative aspect-5/5 bg-surface left-[-10%] sm:left-[-5%] lg:left-[-8%] scale-[1.1] sm:scale-100">
               <Image
-                src="/hero/Bbbb_5.gif"
+                src="/hero/hero-globe.gif"
                 alt=""
                 width={300}
                 height={420}

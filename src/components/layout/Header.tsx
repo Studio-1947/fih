@@ -59,19 +59,19 @@ export default function Header() {
       } ${isCSRPage && !isScrolled ? "bg-transparent shadow-none" : ""}`}
     >
       <div
-        className={`mx-auto w-full max-w-7xl rounded-[2rem] bg-surface px-4 py-4 shadow-[0_12px_32px_rgba(0,0,0,0.18)] transition-all duration-300 ${isScrolled ? "shadow-[0_4px_20px_rgba(0,0,0,0.1)]" : ""}`}
+        className={`mx-auto w-full max-w-7xl rounded-full bg-surface p-2.5 sm:p-3 shadow-[0_12px_32px_rgba(0,0,0,0.18)] transition-all duration-300 ${isScrolled ? "shadow-[0_4px_20px_rgba(0,0,0,0.1)]" : ""}`}
       >
         <div className="relative z-40 flex items-center justify-between gap-1.5 min-[360px]:gap-2 sm:gap-3">
-          <Link href="/" className="flex min-w-0 items-center gap-1.5 min-[360px]:gap-2 sm:gap-3">
+          <Link href="/" className="flex min-w-0 items-center gap-1.5 min-[360px]:gap-2 sm:gap-3 xl:shrink-0">
             <Image
               src="/logos/logo_nav.png"
               alt="Foundation for Innovations in Health logo"
               width={52}
               height={52}
-              className="h-9 w-9 rounded-full object-cover min-[360px]:h-10 min-[360px]:w-10 sm:h-14 sm:w-14"
+              className="h-9 w-9 rounded-full object-cover min-[360px]:h-10 min-[360px]:w-10 sm:h-12 sm:w-12"
               priority
             />
-            <span className="text-[9px] min-[360px]:text-[10px] min-[400px]:text-[11px] font-semibold leading-[1.15] [font-family:var(--font-heading)] sm:text-sm lg:text-sm xl:text-base">
+            <span className="xl:whitespace-nowrap text-[9px] min-[360px]:text-[10px] min-[400px]:text-[11px] font-semibold leading-[1.15] [font-family:var(--font-heading)] sm:text-sm xl:text-base">
               Foundation for
               <br />
               Innovations in Health
@@ -80,14 +80,14 @@ export default function Header() {
 
           <nav
             aria-label="Primary navigation"
-            className="hidden flex-1 min-[1120px]:block"
+            className="hidden flex-1 xl:block"
           >
-            <ul className="flex items-center justify-center gap-4 lg:gap-6">
+            <ul className="flex items-center justify-center gap-3 min-[1440px]:gap-6">
               {navLinks.map((link) => (
                 <li key={link.href} className="relative group">
                   <Link
                     href={link.href}
-                    className={`inline-flex border-y-2 border-transparent py-2 text-[13px] xl:text-sm font-medium [font-family:var(--font-heading)] transition whitespace-nowrap ${
+                    className={`inline-flex border-y-2 border-transparent py-2 text-[13px] min-[1440px]:text-sm font-medium [font-family:var(--font-heading)] transition whitespace-nowrap ${
                       isActivePath(link.href)
                         ? "border-b-primary font-semibold"
                         : "hover:border-b-primary"
@@ -105,7 +105,7 @@ export default function Header() {
 
             <Link
               href="https://fihruralhealth.org/donate/"
-              className="hidden shrink-0 items-center gap-2 rounded-2xl bg-primary px-4 py-2.5 text-[13px] xl:text-sm font-semibold [font-family:var(--font-heading)] min-[1120px]:inline-flex transition hover:scale-105"
+              className="hidden shrink-0 items-center gap-2 h-12 rounded-full bg-primary px-5 text-[13px] xl:text-sm font-semibold [font-family:var(--font-heading)] xl:inline-flex transition hover:scale-105"
             >
               Donate Now
               <Heart
@@ -118,7 +118,7 @@ export default function Header() {
             <button
               type="button"
               onClick={() => setIsMenuOpen((value) => !value)}
-              className="inline-flex cursor-pointer items-center justify-center rounded-xl bg-primary px-4 py-2 text-sm font-semibold text-black [font-family:var(--font-heading)] min-[1120px]:hidden"
+              className="inline-flex cursor-pointer items-center justify-center h-9 rounded-full bg-primary px-4 text-sm font-semibold text-black [font-family:var(--font-heading)] min-[360px]:h-10 sm:h-12 sm:px-5 xl:hidden"
               aria-label="Toggle navigation menu"
               aria-expanded={isMenuOpen}
               aria-controls="mobile-nav-panel"
@@ -134,7 +134,7 @@ export default function Header() {
         <nav
           id="mobile-nav-panel"
           aria-label="Mobile navigation"
-          className="fixed inset-0 z-200 h-dvh w-screen overflow-y-auto bg-white touch-none min-[1120px]:hidden"
+          className="fixed inset-0 z-200 h-dvh w-screen overflow-y-auto bg-white touch-none xl:hidden"
         >
           {/* Header row inside the panel */}
           <div className="flex items-center justify-between px-4 py-4 border-b border-black/5">

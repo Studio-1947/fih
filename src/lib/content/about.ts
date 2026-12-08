@@ -320,6 +320,12 @@ export const aboutContent: AboutContent = {
     title: "Grants & Mandate",
     items: [
       {
+        organization: "Azim Premji Foundation",
+        imagePath: "/grantes%26mandates/Azim%20Premji%20Foundation.png",
+        description:
+          "Azim Premji Foundation has awarded a grant to FIH to implement an Integrated Community Health Programme focusing on screening for non-communicable diseases (NCDs), particularly hypertension and diabetes, and strengthening maternal and newborn care services in tea garden and forest-fringe villages of Kalchini Block, Alipurduar, West Bengal.",
+      },
+      {
         organization: "Biotechnology Industry Research Assistance Council",
         imagePath:
           "/grantes%26mandates/Biotechnology%20Industry%20Research%20Assistance%20Council.png",
